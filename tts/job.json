@@ -1,32 +1,68 @@
 {"jobs": [
- {"name": "r1", "lines": [
-  ["V", "Think of a number from one to ten. Got it? Don't tell me."],
+ {"name": "n1", "lines": [
+  ["V", "Pick any number from one to nine. Don't tell me."],
+  ["V", "Multiply it by nine."],
+  ["V", "Now add the digits of your answer together."],
+  ["V", "Your answer is... nine! Am I right?"],
+  ["V", "Every answer in the nine times table has digits that add up to nine."],
+  ["V", "Comment the number you picked!"]]},
+ {"name": "n2", "lines": [
+  ["V", "Think of any number. Any number at all."],
   ["V", "Double it."],
-  ["V", "Now add ten."],
-  ["V", "Now halve it."],
-  ["V", "Now take away the number you first thought of."],
-  ["V", "Your answer is... five! Am I right?"],
-  ["V", "Here's the secret. Your number disappears, so everyone ends on five."],
-  ["V", "Comment if I got you!"]]},
- {"name": "r2", "lines": [
-  ["V", "Pick any three-digit number. Like seven three two. The first and last digits must be different."],
-  ["V", "Reverse it. Two three seven."],
-  ["V", "Take the smaller from the bigger. Four nine five."],
-  ["V", "Now reverse that. Five nine four."],
-  ["V", "Add them together."],
-  ["V", "One thousand and eighty-nine!"],
-  ["V", "Try it with your own number. You get one thousand and eighty-nine every time. Comment your number!"]]},
- {"name": "r3", "lines": [
-  ["V", "Sixty-five squared."],
-  ["V", "Take the six. Times the next number, seven. Forty-two."],
-  ["V", "Then stick twenty-five on the end."],
-  ["V", "Four thousand two hundred and twenty-five!"],
-  ["V", "Your turn: eighty-five squared."]]},
- {"name": "r4", "lines": [
-  ["V", "Four hundred and fifty-seven, plus three hundred and eighty-six."],
-  ["V", "Go left to right. Four hundred plus three hundred is seven hundred."],
-  ["V", "Fifty plus eighty is a hundred and thirty. So eight hundred and thirty."],
-  ["V", "Seven plus six is thirteen."],
-  ["V", "Eight hundred and forty-three!"],
-  ["V", "Your turn: six hundred and twenty-nine plus two hundred and eighty-four."]]}
+  ["V", "Add six."],
+  ["V", "Halve it."],
+  ["V", "Take away the number you started with."],
+  ["V", "Your answer is... three! Got you?"],
+  ["V", "The secret: the six gets halved to three, and your number cancels out."]]},
+ {"name": "n3", "lines": [
+  ["V", "Pick any digit from one to nine. Write it three times. Like seven seven seven."],
+  ["V", "Add the three digits. Seven plus seven plus seven is twenty-one."],
+  ["V", "Now divide seven hundred and seventy-seven by twenty-one."],
+  ["V", "Thirty-seven!"],
+  ["V", "Try your own digit. You always get thirty-seven. Comment your digit!"]]},
+ {"name": "n4", "lines": [
+  ["V", "Pick any two-digit number. Like forty-seven."],
+  ["V", "Add its digits. Four plus seven is eleven."],
+  ["V", "Take that away from your number. Forty-seven minus eleven is thirty-six."],
+  ["V", "Your answer is always in the nine times table!"],
+  ["V", "Try it with your number and comment your answer."]]},
+ {"name": "s1", "lines": [
+  ["V", "Forty-six times nine."],
+  ["V", "Here's the trick. Times ten, then take one away."],
+  ["V", "Forty-six times ten is four hundred and sixty."],
+  ["V", "Take away forty-six."],
+  ["V", "Four hundred and fourteen!"],
+  ["V", "Your turn: thirty-eight times nine."]]},
+ {"name": "s2", "lines": [
+  ["V", "Seven hundred divided by twenty-five."],
+  ["V", "Here's the trick. Times four, then divide by a hundred."],
+  ["V", "Seven hundred times four is two thousand eight hundred."],
+  ["V", "Divide by a hundred. Twenty-eight!"],
+  ["V", "Your turn: nine hundred divided by twenty-five."]]},
+ {"name": "s3", "lines": [
+  ["V", "Thirty-five percent of sixty."],
+  ["V", "Start with ten percent. Six."],
+  ["V", "Thirty percent is three sixes. Eighteen."],
+  ["V", "Five percent is half of six. Three."],
+  ["V", "Eighteen plus three. Twenty-one!"],
+  ["V", "Your turn: thirty-five percent of eighty."]]},
+ {"name": "s4", "lines": [
+  ["V", "Sixteen times thirty-five."],
+  ["V", "Here's the trick. Halve one, double the other."],
+  ["V", "Sixteen halves to eight. Thirty-five doubles to seventy."],
+  ["V", "Eight times seventy. Five hundred and sixty!"],
+  ["V", "Your turn: fourteen times forty-five."]]},
+ {"name": "s5", "lines": [
+  ["V", "Forty-seven times one hundred and one."],
+  ["V", "Here's the trick. Just write the number twice."],
+  ["V", "Forty-seven, forty-seven."],
+  ["V", "Four thousand seven hundred and forty-seven!"],
+  ["V", "Your turn: sixty-three times one hundred and one."]]},
+ {"name": "s6", "lines": [
+  ["V", "Forty-eight squared."],
+  ["V", "Forty-eight is two below fifty."],
+  ["V", "Take twenty-five, minus two. Twenty-three."],
+  ["V", "Then two squared, written as zero four."],
+  ["V", "Two thousand three hundred and four!"],
+  ["V", "Your turn: forty-seven squared."]]}
 ]}

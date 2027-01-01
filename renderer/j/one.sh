@@ -1,0 +1,2 @@
+s=$1; F=/home/claude/out/final/gcsevisualmaths-$s; cd /home/claude/trap; [ -f $F.ok ] && exit 0
+python3 trap.py j/cfg/$s.py /tmp/f_$s.mp4 >/dev/null 2>/tmp/f_$s.err && ./addding.sh /tmp/f_$s.mp4 $F.mp4 $(grep REVEAL j/cfg/$s.py | cut -d= -f2) && python3 trap.py j/cfg/$s.py $F-thumbnail.png thumb && python3 j/check2.py $F.mp4 $s > j/chk_$s.txt 2>&1 && touch $F.ok && rm /tmp/f_$s.mp4 && echo OK $s $(du -m $F.mp4 | cut -f1)MB || echo FAIL $s

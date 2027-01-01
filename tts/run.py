@@ -1,6 +1,8 @@
 import json, os, torch, torchaudio as ta
 from chatterbox.tts import ChatterboxTTS
 job = json.load(open("tts/job.json"))
+K, N = int(os.environ.get("SHARD", 0)), int(os.environ.get("NSHARD", 1))
+job["jobs"] = job["jobs"][K::N]
 m = ChatterboxTTS.from_pretrained(device="cpu")
 os.makedirs("tts_out", exist_ok=True)
 REF = {"S": "tts/ref.wav", "T": "tts/ref_f.wav", "V": "tts/ref_v.wav"}

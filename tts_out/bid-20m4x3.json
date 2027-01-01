@@ -1,0 +1,38 @@
+[
+ [
+  0.0,
+  4.52,
+  "V",
+  "Is twenty minus four times three equal to forty eight, or eight?"
+ ],
+ [
+  4.77,
+  8.61,
+  "V",
+  "Most people say forty eight. That's the wrong order."
+ ],
+ [
+  8.86,
+  12.74,
+  "V",
+  "Multiply first. Four times three is twelve."
+ ],
+ [
+  12.99,
+  17.07,
+  "V",
+  "Then subtract. Twenty minus twelve is eight."
+ ],
+ [
+  17.32,
+  20.96,
+  "V",
+  "So the answer is eight!"
+ ],
+ [
+  21.21,
+  27.65,
+  "V",
+  "Your turn. Thirty minus five times four. Comment your answer!"
+ ]
+]

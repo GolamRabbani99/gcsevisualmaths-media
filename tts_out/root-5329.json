@@ -1,0 +1,44 @@
+[
+ [
+  0.0,
+  7.08,
+  "V",
+  "Can you find the square root of five three two nine, with no calculator? Is it seventy seven, or seventy three?"
+ ],
+ [
+  7.33,
+  11.61,
+  "V",
+  "Here's the trick. Look at the last digit."
+ ],
+ [
+  11.86,
+  17.22,
+  "V",
+  "It ends in nine, so the answer ends in three or seven."
+ ],
+ [
+  17.47,
+  23.79,
+  "V",
+  "Fifty three. Seven squared is forty nine, so it starts with seven."
+ ],
+ [
+  24.04,
+  30.76,
+  "V",
+  "Seventy five squared is fifty six twenty five. Too big. So it's the smaller one."
+ ],
+ [
+  31.01,
+  34.33,
+  "V",
+  "So the answer is seventy three!"
+ ],
+ [
+  34.58,
+  40.86,
+  "V",
+  "Your turn. The square root of three two four nine. Comment your answer!"
+ ]
+]
